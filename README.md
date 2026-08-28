@@ -1,24 +1,21 @@
-# Leonardo — Portfólio Web
+🚀 **Meu portfólio está no ar!**
 
-Portfólio estático pronto para GitHub Pages. Não precisa de Node, npm ou servidor: abra `index.html` localmente ou publique o conteúdo deste diretório em um repositório GitHub.
+Hoje quero compartilhar uma conquista importante: coloquei meu portfólio profissional no ar e agora ele está disponível para acesso público. 🎉
 
-## Acesse os projetos: https://itslcordeiro.github.io/portfolio/
+No portfólio, além de apresentar um pouco sobre mim e minhas habilidades, também estão presentes **alguns dos projetos que venho desenvolvendo**, mostrando na prática minha evolução e meus conhecimentos em **desenvolvimento web, Front-End, responsividade, UI/UX e experiência do usuário**.
 
-## Estrutura
+Cada projeto representa uma oportunidade de colocar meus conhecimentos em prática, aprender algo novo e evoluir como desenvolvedor. 💻
 
-- `index.html` — página principal do portfólio
-- `styles.css` — estilos do portfólio
-- `projetos/forno-27/` — projeto Forno 27
-- `projetos/black-crown/` — projeto Black Crown Barber
-- `projetos/odontovitta/` — projeto OdontoVitta
+🔗 **Confira meu portfólio:**
+https://itslcordeiro.github.io/portfolio/
 
-Os cards do portfólio apontam para os três projetos e todos os projetos possuem navegação e interações próprias.
+O código também está disponível no GitHub:
 
-## GitHub Pages
+🔗 **GitHub:**
+https://github.com/itslcordeiro/portfolio
 
-1. Crie um repositório no GitHub.
-2. Envie **o conteúdo desta pasta** para a raiz do repositório.
-3. Vá em **Settings → Pages**.
-4. Em *Build and deployment*, escolha **Deploy from a branch**.
-5. Selecione a branch `main` e a pasta `/ (root)`.
-6. Salve e aguarde a publicação.
+Esse é só o começo. 🚀 Estou sempre buscando aprender, desenvolver novos projetos e transformar ideias em soluções reais.
+
+Fico aberto a **feedbacks, conexões e novas oportunidades**! 🤝
+
+#DesenvolvimentoWeb #Desenvolvedor #FrontEnd #WebDevelopment #Programação #Tecnologia #HTML #CSS #JavaScript #GitHub #Portfolio #UIUX #DesenvolvimentoDeSoftware #OpenToWork
