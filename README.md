@@ -2,6 +2,8 @@
 
 Portfólio estático pronto para GitHub Pages. Não precisa de Node, npm ou servidor: abra `index.html` localmente ou publique o conteúdo deste diretório em um repositório GitHub.
 
+## Acesse os projetos: https://itslcordeiro.github.io/portfolio/
+
 ## Estrutura
 
 - `index.html` — página principal do portfólio
