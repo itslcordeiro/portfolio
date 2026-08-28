@@ -22,5 +22,3 @@ Os cards do portfólio apontam para os três projetos e todos os projetos possue
 4. Em *Build and deployment*, escolha **Deploy from a branch**.
 5. Selecione a branch `main` e a pasta `/ (root)`.
 6. Salve e aguarde a publicação.
-
-> As imagens dos projetos usam URLs externas do Unsplash e os botões de agendamento/pedido usam WhatsApp. Troque os números e dados de contato pelos dados reais antes da publicação comercial.
